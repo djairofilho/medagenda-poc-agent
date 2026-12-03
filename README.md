@@ -4,6 +4,11 @@ POC de atendimento para uma clínica fictícia. O FastAPI expõe chat, consultas
 
 > Use somente dados fictícios. A API ainda não tem autenticação para pacientes reais.
 
+O grafo roteia a conversa entre triagem de sintomas, informações sobre a clínica
+e agendamento transacional — com verificação de emergência antes do roteamento:
+
+![Grafo LangGraph do agente](docs/langgraph_diagram.png)
+
 ## Estrutura
 
 ```text
